@@ -29,3 +29,7 @@ Each entry in `posts` keeps the original fields from X (`id`, `url`, `author`, `
 | `zernio_draft_id` | Zernio draft id for the take saved to the @VikkneshwaranR X account, or `null` if draft creation failed |
 
 `quoted_post` is the post being quoted, when X returned it (`id`, `url`, `author`, `text`). Some early-day quotes may have a null author or text if the original was not available at capture time.
+
+## Source archives
+
+- `sources/astrogobinda.json` — archive of Vedic astrology / jyotisha posts by [@AstroGobinda](https://x.com/AstroGobinda) (user id 1636022125021544452), extracted 2026-12-17. Covers posts from 2026-04-04 to 2026-12-17 (the earliest posts the X API returned for this account). Retweets, banter, promos, devotional/festival posts and unrelated topics are left out; replies to other accounts are kept only when they make a real jyotisha point. Each post has `id`, `url`, `created_at` (UTC), full `text` (long posts use the note text), a `topic` tag, `likes`, `reposts`, `replies`, `is_self_thread_reply` and `conversation_id`; quote posts also carry `quoted_post`. Sorted newest first.
